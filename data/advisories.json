@@ -1,0 +1,128 @@
+{
+  "weather": [
+    {
+      "id": "w1",
+      "query": "will it rain",
+      "answer": "Rain is unlikely today. Next rainfall is expected in 2 days."
+    },
+    {
+      "id": "w2",
+      "query": "weather",
+      "answer": "The weather is partly cloudy with mild humidity."
+    },
+    {
+      "id": "w3",
+      "query": "rain tomorrow",
+      "answer": "No major rain expected tomorrow, only light drizzle possible."
+    },
+    {
+      "id": "w4",
+      "query": "today weather",
+      "answer": "Today is warm with temperatures around 32°C."
+    },
+    {
+      "id": "w5",
+      "query": "is it cloudy",
+      "answer": "Yes, skies are partially cloudy today."
+    },
+    {
+      "id": "w6",
+      "query": "temperature today",
+      "answer": "The maximum temperature today will be around 34°C."
+    },
+    {
+      "id": "w7",
+      "query": "how hot will it be",
+      "answer": "Expect high temperatures up to 35°C in the afternoon."
+    },
+    {
+      "id": "w8",
+      "query": "is there a storm",
+      "answer": "No storm warning has been issued for your region."
+    },
+    {
+      "id": "w9",
+      "query": "rainfall forecast",
+      "answer": "Light rainfall is expected in the coming 48 hours."
+    },
+    {
+      "id": "w10",
+      "query": "humidity level",
+      "answer": "Humidity levels are currently at 65%."
+    }
+  ],
+  "crop_management": [
+    {
+      "id": "c1",
+      "query": "paddy blast",
+      "answer": "Blast disease found in paddy. Spray tricyclazole as per dosage."
+    },
+    {
+      "id": "c2",
+      "query": "brown spots on leaves",
+      "answer": "Brown spots indicate fungal infection. Remove affected leaves."
+    },
+    {
+      "id": "c3",
+      "query": "rice disease",
+      "answer": "Common rice diseases are blast, sheath blight, and bacterial leaf blight."
+    },
+    {
+      "id": "c4",
+      "query": "yellow leaves in paddy",
+      "answer": "Yellow leaves are due to nitrogen deficiency. Apply urea appropriately."
+    },
+    {
+      "id": "c5",
+      "query": "rust in wheat",
+      "answer": "Yellow rust detected. Use resistant varieties and fungicide sprays."
+    },
+    {
+      "id": "c6",
+      "query": "black spots wheat leaves",
+      "answer": "Black spots suggest leaf blight. Ensure proper field sanitation."
+    },
+    {
+      "id": "c7",
+      "query": "bollworm attack cotton",
+      "answer": "Bollworm attack detected. Use pheromone traps and neem-based sprays."
+    },
+    {
+      "id": "c8",
+      "query": "whitefly in cotton",
+      "answer": "Spray neem oil or recommended insecticides to control whiteflies."
+    }
+  ],
+  "schemes": [
+    {
+      "id": "s1",
+      "query": "kisan credit",
+      "answer": "Kisan Credit Card provides easy loans for crop expenses."
+    },
+    {
+      "id": "s2",
+      "query": "seed subsidy",
+      "answer": "Farmers can get up to 50% subsidy on certified seeds."
+    },
+    {
+      "id": "s3",
+      "query": "government subsidy",
+      "answer": "Government provides subsidies on fertilizers, seeds, and equipment."
+    },
+    {
+      "id": "s4",
+      "query": "PM Kisan Yojana",
+      "answer": "Eligible farmers get ₹6,000 per year in three installments."
+    },
+    {
+      "id": "s5",
+      "query": "crop insurance",
+      "answer": "PM Fasal Bima Yojana insures crops against natural calamities."
+    },
+    {
+      "id": "s6",
+      "query": "solar pump subsidy",
+      "answer": "Government offers 30-60% subsidy on solar water pumps."
+    }
+  ]
+}
